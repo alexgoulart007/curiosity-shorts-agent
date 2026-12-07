@@ -1,9 +1,8 @@
 {
-  "updated": "2026-11-30T11:06:01.085138+00:00",
+  "updated": "2026-12-07T10:59:29.985710+00:00",
   "weights": {
-    "animais": 14,
-    "corpo humano": 16,
-    "historia": 10,
+    "animais": 16,
+    "historia": 11,
     "ciencia": 19
   },
   "channels": [
@@ -14,15 +13,15 @@
     "fatoscuriosos_"
   ],
   "channels_analyzed": 3,
-  "videos_analyzed": 78,
+  "videos_analyzed": 77,
   "samples": {
     "espaco": 1,
     "animais": 8,
     "natureza": 3,
-    "corpo humano": 6,
+    "corpo humano": 4,
     "historia": 8,
-    "tecnologia": 0,
-    "ciencia": 14,
+    "tecnologia": 1,
+    "ciencia": 15,
     "cultura": 2
   }
 }
