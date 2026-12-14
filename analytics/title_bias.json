@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07T09:27:02.826772+00:00",
+  "updated": "2026-12-14T15:16:46.431229+00:00",
   "metric": "median_views",
   "bias": {
-    "pergunta": 27.0,
-    "afirmacao": 16.0
+    "pergunta": 29.5,
+    "afirmacao": 46.5
   },
   "samples": {
-    "pergunta": 53,
-    "afirmacao": 7
+    "pergunta": 54,
+    "afirmacao": 6
   },
-  "winner": "pergunta"
+  "winner": "afirmacao"
 }
