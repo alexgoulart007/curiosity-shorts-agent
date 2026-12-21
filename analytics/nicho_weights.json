@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-14T15:16:46.431229+00:00",
+  "updated": "2026-12-21T06:53:53.189706+00:00",
   "metric": "median_views_per_day",
   "weights": {
     "espaco": 5,
-    "animais": 28,
+    "animais": 30,
     "natureza": 7,
     "corpo humano": 5,
     "historia": 6,
-    "tecnologia": 40,
-    "ciencia": 4,
-    "cultura": 6
+    "tecnologia": 29,
+    "ciencia": 5,
+    "cultura": 7
   },
   "samples": {
     "espaco": 6,
-    "animais": 10,
-    "natureza": 4,
-    "corpo humano": 5,
-    "historia": 7,
-    "tecnologia": 12,
-    "ciencia": 11,
-    "cultura": 5
+    "animais": 11,
+    "natureza": 3,
+    "corpo humano": 6,
+    "historia": 6,
+    "tecnologia": 17,
+    "ciencia": 8,
+    "cultura": 3
   },
   "prior": 10,
   "shrinkage_k": 3,
