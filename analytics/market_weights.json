@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14T16:53:10.844162+00:00",
+  "updated": "2026-12-21T08:25:02.069470+00:00",
   "weights": {
-    "animais": 16,
-    "historia": 11,
-    "ciencia": 19
+    "animais": 17,
+    "historia": 10,
+    "ciencia": 18
   },
   "channels": [
     "vocesabia",
@@ -13,12 +13,12 @@
     "fatoscuriosos_"
   ],
   "channels_analyzed": 3,
-  "videos_analyzed": 84,
+  "videos_analyzed": 85,
   "samples": {
     "espaco": 1,
-    "animais": 10,
+    "animais": 11,
     "natureza": 2,
-    "corpo humano": 4,
+    "corpo humano": 3,
     "historia": 8,
     "tecnologia": 1,
     "ciencia": 15,
